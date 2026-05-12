@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6584</color>
+    <color name="accent_dark">#C9345A</color>
+    <color name="card_gradient_end">#7E57C2</color>
+    <color name="card_gradient_start">#3D5AFE</color>
+    <color name="cat_bills">#96CEB4</color>
+    <color name="cat_education">#98D8C8</color>
+    <color name="cat_entertainment">#F7DC6F</color>
+    <color name="cat_food">#FF6B6B</color>
+    <color name="cat_health">#DDA0DD</color>
+    <color name="cat_others">#F0A07A</color>
+    <color name="cat_shopping">#45B7D1</color>
+    <color name="cat_travel">#4ECDC4</color>
+    <color name="chip_bg_selected">#3D5AFE</color>
+    <color name="chip_bg_unselected">#243447</color>
+    <color name="chip_text_selected">#FFFFFF</color>
+    <color name="chip_text_unselected">#B0BEC5</color>
+    <color name="divider">#1AFFFFFF</color>
+    <color name="error">#F44336</color>
+    <color name="gradient_end">#0F3460</color>
+    <color name="gradient_mid">#16213E</color>
+    <color name="gradient_start">#1A1A2E</color>
+    <color name="primary">#3D5AFE</color>
+    <color name="primary_dark">#0031CA</color>
+    <color name="primary_light">#8187FF</color>
+    <color name="ripple">#20FFFFFF</color>
+    <color name="scrim">#80000000</color>
+    <color name="success">#4CAF50</color>
+    <color name="surface">#1E2A3A</color>
+    <color name="surface_elevated">#2A3F55</color>
+    <color name="surface_variant">#243447</color>
+    <color name="text_hint">#607D8B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="warning">#FF9800</color>
+    <color name="window_background">#0D1B2A</color>
+    <dimen name="button_corner_radius">14dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_padding_horizontal">24dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">6dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="chart_height_bar">220dp</dimen>
+    <dimen name="chart_height_pie">260dp</dimen>
+    <dimen name="icon_size_lg">48dp</dimen>
+    <dimen name="icon_size_md">32dp</dimen>
+    <dimen name="icon_size_sm">24dp</dimen>
+    <dimen name="input_margin_bottom">16dp</dimen>
+    <dimen name="item_height">80dp</dimen>
+    <dimen name="item_margin_vertical">6dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="screen_padding_vertical">16dp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_body_lg">16sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_heading_lg">24sp</dimen>
+    <dimen name="text_heading_md">20sp</dimen>
+    <dimen name="text_heading_xl">28sp</dimen>
+    <dimen name="text_tiny">10sp</dimen>
+    <dimen name="text_title">18sp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <string name="add_expense">Add Expense</string>
+    <string name="all_expenses">All Expenses</string>
+    <string name="analytics">Analytics</string>
+    <string name="app_name">Expense Tracker</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_save">Save Expense</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_update">Update Expense</string>
+    <string name="cat_bills">Bills &amp; Utilities</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_food">Food &amp; Dining</string>
+    <string name="cat_health">Health &amp; Medical</string>
+    <string name="cat_others">Others</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_travel">Travel &amp; Transport</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="delete_confirm_msg">Are you sure you want to delete this expense?</string>
+    <string name="delete_confirm_title">Delete Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="gcm_defaultSenderId" translatable="false">1059435137500</string>
+    <string name="google_api_key" translatable="false">AIzaSyAveA8KY25HpYPH7xY5JGBYqFilrZQ6kss</string>
+    <string name="google_app_id" translatable="false">1:1059435137500:android:472d6d024a50661cc4a719</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAveA8KY25HpYPH7xY5JGBYqFilrZQ6kss</string>
+    <string name="google_storage_bucket" translatable="false">expense-tracker-39660.firebasestorage.app</string>
+    <string name="hint_amount">Amount (₹)</string>
+    <string name="hint_category">Select Category</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="hint_date">Select Date</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="last_month">Last Month</string>
+    <string name="login_subtitle">Sign in to track your expenses</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="menu_charts">Charts</string>
+    <string name="menu_logout">Logout</string>
+    <string name="monthly_comparison">Monthly Comparison</string>
+    <string name="no_data">No data to display yet.\nAdd some expenses to see your analytics!</string>
+    <string name="no_expenses">No expenses found</string>
+    <string name="no_transactions">No transactions yet.\nTap + to add your first expense!</string>
+    <string name="project_id" translatable="false">expense-tracker-39660</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="see_all">See All</string>
+    <string name="this_month">This Month</string>
+    <string name="total_expenses">Total Expenses</string>
+    <string name="tv_has_account">Already have an account? Sign In</string>
+    <string name="tv_no_account">Don\'t have an account? Register</string>
+    <string name="tv_skip">Continue as Guest</string>
+    <string name="view_charts">View Analytics</string>
+    <style name="ButtonPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="elevation">4dp</item>
+    </style>
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="contentPaddingLeft">16dp</item>
+        <item name="contentPaddingRight">16dp</item>
+        <item name="contentPaddingTop">16dp</item>
+        <item name="contentPaddingBottom">16dp</item>
+    </style>
+    <style name="DatePickerDialogTheme" parent="Theme.MaterialComponents.Dialog">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+    </style>
+    <style name="FABStyle" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="tint">@color/text_on_primary</item>
+        <item name="elevation">8dp</item>
+    </style>
+    <style name="ShapeLarge" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="ShapeMedium" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeSmall" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="TextInputLayoutDark" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary_light</item>
+        <item name="boxBackgroundColor">@color/surface_variant</item>
+        <item name="hintTextColor">@color/primary_light</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+    </style>
+    <style name="Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
+        <item name="colorOnSecondary">@color/text_on_primary</item>
+
+        
+        <item name="android:colorBackground">@color/window_background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        
+        <item name="android:statusBarColor">@color/gradient_start</item>
+        <item name="android:navigationBarColor">@color/window_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeSmall</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeMedium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeLarge</item>
+    </style>
+    <style name="ToolbarStyle" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextColor">@color/text_primary</item>
+        <item name="navigationIconTint">@color/text_primary</item>
+    </style>
+</resources>

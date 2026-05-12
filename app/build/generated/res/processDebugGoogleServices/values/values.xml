@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">1059435137500</string>
+    <string name="google_api_key" translatable="false">AIzaSyAveA8KY25HpYPH7xY5JGBYqFilrZQ6kss</string>
+    <string name="google_app_id" translatable="false">1:1059435137500:android:472d6d024a50661cc4a719</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAveA8KY25HpYPH7xY5JGBYqFilrZQ6kss</string>
+    <string name="google_storage_bucket" translatable="false">expense-tracker-39660.firebasestorage.app</string>
+    <string name="project_id" translatable="false">expense-tracker-39660</string>
+</resources>

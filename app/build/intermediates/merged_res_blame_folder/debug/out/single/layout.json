@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/item_dropdown.xml",
+        "source": "com.expensetracker.app-main-50:/layout/item_dropdown.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/activity_expense_list.xml",
+        "source": "com.expensetracker.app-main-50:/layout/activity_expense_list.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/item_category_summary.xml",
+        "source": "com.expensetracker.app-main-50:/layout/item_category_summary.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/activity_login.xml",
+        "source": "com.expensetracker.app-main-50:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.expensetracker.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/activity_add_expense.xml",
+        "source": "com.expensetracker.app-main-50:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/item_expense.xml",
+        "source": "com.expensetracker.app-main-50:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-47:/layout/activity_charts.xml",
+        "source": "com.expensetracker.app-main-50:/layout/activity_charts.xml"
+    }
+]

@@ -1,0 +1,25 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+// Single authoritative repo list for ALL dependencies (Gradle 7+ style)
+// This replaces the old allprojects { repositories {} } block in build.gradle
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // Required for MPAndroidChart
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "ExpenseTracker"
+include ':app'
